@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>何璐婷 · 罗技管培生作品集</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">HLT<span class="accent-dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#competency" class="nav-link">能力</a></li>
+                <li><a href="#experience" class="nav-link">经历</a></li>
+                <li><a href="#projects" class="nav-link">项目</a></li>
+                <li><a href="#data" class="nav-link">数据</a></li>
+                <li><a href="#insight" class="nav-link">洞察</a></li>
+                <li><a href="#benchmark" class="nav-link">对标</a></li>
+                <li><a href="#english" class="nav-link">English</a></li>
+                <li><a href="#contact" class="nav-link contact-btn">联系</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-grid-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal">2026 届 · 本科毕业生</div>
+            <h1 class="hero-title reveal">
+                何璐婷
+                <span class="hero-subtitle">Luting He</span>
+            </h1>
+            <p class="hero-tagline reveal">
+                <span class="typing-text" id="typingText"></span>
+                <span class="cursor-blink">|</span>
+            </p>
+            <p class="hero-desc reveal">
+                电子信息工程专业 · 技术逻辑 × 客户意识 × 强执行力<br>
+                目标：罗技中国管理培训生
+            </p>
+            <div class="hero-actions reveal">
+                <a href="#about" class="btn-primary">了解更多
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#contact" class="btn-outline">联系我</a>
+            </div>
+            <div class="hero-stats reveal">
+                <div class="stat-item"><span class="stat-num">3</span><span class="stat-label">省级长跑冠军</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat-item"><span class="stat-num">3</span><span class="stat-label">个嵌入式项目</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat-item"><span class="stat-num">100+</span><span class="stat-label">客户对接经验</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat-item"><span class="stat-num">2000+</span><span class="stat-label">活动覆盖人次</span></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">01</span>
+                <h2>About Me</h2>
+                <p class="section-sub">个人概览</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>2026届本科毕业生，<span class="highlight-text">兼具技术逻辑与客户服务意识</span>。实习中积累了客户需求分析、数据洞察与跨部门协同经验；社团管理锻炼了组织统筹与问题解决能力；体育竞技塑造了强执行力、抗压能力与目标感。</p>
+                    <p>对科技行业销售与市场营销充满热情，善于快速学习新产品知识，乐于探索新鲜事物。<span class="highlight-text">期待加入罗技管理培训生项目</span>，通过轮岗深度参与市场、销售、电商等核心业务，与公司共同成长。</p>
+                </div>
+                <div class="about-info reveal">
+                    <div class="info-card">
+                        <div class="info-row">
+                            <span class="info-label">学校</span>
+                            <span class="info-value">山东工商学院</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">专业</span>
+                            <span class="info-value">电子信息工程</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">学历</span>
+                            <span class="info-value">本科 · 2022-2026</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">GPA</span>
+                            <span class="info-value">专业前20%</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">奖项</span>
+                            <span class="info-value">校长奖学金 · iCAN省三等奖</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">意向</span>
+                            <span class="info-value tag-value">管理培训生</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competency -->
+    <section class="section section-dark" id="competency">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">02</span>
+                <h2>Core Competencies</h2>
+                <p class="section-sub">核心能力对标</p>
+            </div>
+            <p class="section-desc reveal">将个人经历直接映射到罗技管培生任职要求，用证据说话。</p>
+            <div class="competency-grid">
+                <div class="comp-card reveal">
+                    <div class="comp-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 16l4-8 4 8 4-8"/></svg></div>
+                    <h3>数据分析能力</h3>
+                    <div class="comp-evidence">
+                        <p><strong>我的证据：</strong>实习中通过 Excel 数据透视表、VLOOKUP 分析 100+ 客户数据，输出需求报告；项目中通过数据测试发现传输瓶颈并优化。</p>
+                    </div>
+                    <div class="comp-reference">
+                        <span class="ref-badge">行业参考</span>
+                        <p>联合利华用数据透视表做 ABC 客户分层，宝洁市场部用交叉频次分析输出客户画像。</p>
+                    </div>
+                </div>
+                <div class="comp-card reveal">
+                    <div class="comp-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                    <h3>沟通谈判与协同</h3>
+                    <div class="comp-evidence">
+                        <p><strong>我的证据：</strong>协调 5 个部门策划执行 10+ 场校级活动覆盖 2000+ 人次；实习中对接 100+ 客户并跨部门推进问题闭环，响应时效提升 30%。</p>
+                    </div>
+                    <div class="comp-reference">
+                        <span class="ref-badge">行业参考</span>
+                        <p>麦肯锡顾问的核心能力"金字塔沟通法"，本质就是跨层级、跨部门的信息同步与问题推进。</p>
+                    </div>
+                </div>
+                <div class="comp-card reveal">
+                    <div class="comp-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+                    <h3>组织统筹</h3>
+                    <div class="comp-evidence">
+                        <p><strong>我的证据：</strong>搭建俱乐部文件管理体系，规范 100+ 份文件，检索效率提升 70%；建立 SOP 流程，工作出错率降低 30%。</p>
+                    </div>
+                    <div class="comp-reference">
+                        <span class="ref-badge">行业参考</span>
+                        <p>华为推行"日落法"：决策必须落实到文档，标准化文档管理使项目交接效率提升约 40%。</p>
+                    </div>
+                </div>
+                <div class="comp-card reveal">
+                    <div class="comp-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></div>
+                    <h3>IT/科技行业适配</h3>
+                    <div class="comp-evidence">
+                        <p><strong>我的证据：</strong>电子信息工程专业背景，完成 3 个嵌入式/IoT 项目；自主学习 AI 基础、数字化营销、ToB 销售方法论。</p>
+                    </div>
+                    <div class="comp-reference">
+                        <span class="ref-badge">行业参考</span>
+                        <p>科技行业销售越来越要求"技术理解力"——Salesforce 的售前团队核心能力正是技术背景 + 商业沟通。</p>
+                    </div>
+                </div>
+                <div class="comp-card reveal">
+                    <div class="comp-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                    <h3>执行力与抗压</h3>
+                    <div class="comp-evidence">
+                        <p><strong>我的证据：</strong>连续 3 年山东省大学生田径锦标赛女子 5000m、10000m 双冠军，省级优秀运动员。竞技体育塑造了极强的目标感与抗压能力。</p>
+                    </div>
+                    <div class="comp-reference">
+                        <span class="ref-badge">行业参考</span>
+                        <p>字节跳动招聘看重"字节范儿"之一就是"始终创业"心态——本质上就是强执行力和高抗压。</p>
+                    </div>
+                </div>
+                <div class="comp-card reveal">
+                    <div class="comp-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                    <h3>快速学习</h3>
+                    <div class="comp-evidence">
+                        <p><strong>我的证据：</strong>跨领域自主学习 AI 原理、数字化营销、SaaS 产品模式、ToB 销售方法论，能快速转化新知识为可执行认知。</p>
+                    </div>
+                    <div class="comp-reference">
+                        <span class="ref-badge">行业参考</span>
+                        <p>高盛分析师培训体系的核心就是"learn by doing"——在真实项目中快速掌握新领域知识。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Experience -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">03</span>
+                <h2>Experience</h2>
+                <p class="section-sub">实习与校园经历</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2026.01 - 2026.03</div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <h3>教务管理实习生</h3>
+                            <span class="company">厦门思鹭未来文化有限公司</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li><strong>客户管理与需求分析：</strong>对接 100+ 学员及家长，运用 Excel 数据透视表、VLOOKUP 进行多维度客户数据分析，输出需求报告，为课程优化与销售跟进提供数据决策支持，客户运营效率提升 20%</li>
+                            <li><strong>跨部门协同：</strong>协同教学、运营部门推进服务流程优化，全程跟进客户问题直至闭环，客户诉求响应时效提升 30%，培养了以客户为中心的销售服务意识</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>客户分析</span><span>Excel</span><span>跨部门协同</span><span>CRM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2024.02 - 2025.09</div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <h3>Running 俱乐部秘书长</h3>
+                            <span class="company">山东工商学院</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li><strong>制度与流程建设：</strong>搭建完整文件管理体系，规范管理 100+ 份俱乐部文件，检索效率提升 70%；制定并推行 SOP 流程，工作出错率降低 30%</li>
+                            <li><strong>活动统筹与执行：</strong>跨部门协调 5 个团队，策划并执行 10+ 场校级活动，累计覆盖 2000+ 人次，锻炼了组织统筹、沟通谈判与执行力</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>SOP</span><span>文件管理</span><span>活动策划</span><span>团队管理</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-dark" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">04</span>
+                <h2>Projects</h2>
+                <p class="section-sub">项目精选</p>
+            </div>
+            <p class="section-desc reveal">每个项目用"产品思维"视角重新讲述——不只关注技术实现，更关注用户需求、问题拆解与结果验证。</p>
+            <div class="projects-grid">
+                <div class="project-card reveal" style="--card-index:0">
+                    <div class="project-card-glow"></div>
+                    <div class="project-number">01</div>
+                    <h3>基于STM32的多模态智能防近视提醒器</h3>
+                    <div class="project-role">核心负责人</div>
+                    <p class="project-summary">从用户场景出发——识别学生趴桌、光线不足等导致近视的行为模式，设计多传感器融合方案，完成从需求拆解、软硬件架构开发到性能验证的完整产品闭环。</p>
+                    <ul class="project-details">
+                        <li>负责 STM32F103C8T6 核心架构搭建，完成多传感器驱动开发与联调</li>
+                        <li>基于 C 语言实现数据采集、滤波与逻辑控制</li>
+                        <li>性能测试：测距误差 &le; &plusmn;0.5cm，响应延迟 &lt; 100ms</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>STM32</span><span>嵌入式</span><span>C</span><span>传感器</span>
+                    </div>
+                </div>
+                <div class="project-card reveal" style="--card-index:1">
+                    <div class="project-card-glow"></div>
+                    <div class="project-number">02</div>
+                    <h3>智能调节排水井盖</h3>
+                    <div class="project-role">主要成员 · iCAN省三等奖</div>
+                    <p class="project-summary">以市场为导向的产品设计——针对城市内涝场景，提出智慧井盖方案，拆解 20+ 项需求并推动解决软硬件适配问题，优化项目推进流程。</p>
+                    <ul class="project-details">
+                        <li>负责传感器选型与 LoRaWAN 通信方案设计</li>
+                        <li>协同团队解决 10+ 项软硬件适配问题</li>
+                        <li>优化项目流程，准备周期缩短 20%</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>LoRaWAN</span><span>IoT</span><span>传感器</span><span>iCAN</span>
+                    </div>
+                </div>
+                <div class="project-card reveal" style="--card-index:2">
+                    <div class="project-card-glow"></div>
+                    <div class="project-number">03</div>
+                    <h3>元宇宙数字孪生 - 智能农业环境监测</h3>
+                    <div class="project-role">主要成员</div>
+                    <p class="project-summary">探索前沿技术应用——搭建 Linux 测试环境完成 MQTT 数据上云全链路测试，通过数据分析发现传输瓶颈并推动解决，积累了数据驱动决策的实践经验。</p>
+                    <ul class="project-details">
+                        <li>搭建 Linux 测试环境，完成 MQTT 网关配置与数据上云测试</li>
+                        <li>验证数据传输稳定性，输出功能校验报告</li>
+                        <li>通过测试数据分析发现瓶颈，提出并推动优化方案</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>MQTT</span><span>Linux</span><span>数字孪生</span><span>数据测试</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Data Analysis -->
+    <section class="section" id="data">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">05</span>
+                <h2>Data Analysis</h2>
+                <p class="section-sub">数据分析展示</p>
+            </div>
+            <p class="section-desc reveal">从客户需求分析到项目性能测试，用数据说话的能力贯穿了我的实习与项目经历。</p>
+            <div class="data-grid">
+                <div class="data-card reveal">
+                    <div class="data-card-header">
+                        <div class="data-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                        </div>
+                        <h3>客户需求分析 · 实习</h3>
+                    </div>
+                    <div class="data-visual">
+                        <div class="chart-placeholder">
+                            <div class="bar-chart">
+                                <div class="bar" style="--h:85%"><span>A类客户</span></div>
+                                <div class="bar" style="--h:65%"><span>B类客户</span></div>
+                                <div class="bar" style="--h:45%"><span>C类客户</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <p>通过数据透视表对 100+ 客户进行多维度分层分析（购买频次、客单价、需求品类），输出需求报告支撑销售策略调整，客户运营效率提升 20%。</p>
+                </div>
+                <div class="data-card reveal">
+                    <div class="data-card-header">
+                        <div class="data-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </div>
+                        <h3>性能测试 · 智能防近视项目</h3>
+                    </div>
+                    <div class="data-visual">
+                        <div class="metric-display">
+                            <div class="metric-item">
+                                <span class="metric-value">&le; &plusmn;0.5cm</span>
+                                <span class="metric-label">测距误差</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">&lt; 100ms</span>
+                                <span class="metric-label">响应延迟</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">98.5%</span>
+                                <span class="metric-label">数据准确率</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p>基于 C 语言实现数据采集与滤波算法，通过反复测试优化传感器参数，达到工业级精度要求，验证了严谨的问题分析与解决能力。</p>
+                </div>
+                <div class="data-card reveal">
+                    <div class="data-card-header">
+                        <div class="data-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                        <h3>数据传输分析 · 智慧农业项目</h3>
+                    </div>
+                    <div class="data-visual">
+                        <div class="line-chart-placeholder">
+                            <svg viewBox="0 0 200 80" class="line-chart-svg">
+                                <polyline points="0,65 20,55 40,60 60,45 80,50 100,35 120,40 140,25 160,30 180,20 200,25" fill="none" stroke="#00d4ff" stroke-width="2.5"/>
+                                <polyline points="0,70 20,62 40,58 60,50 80,48 100,42 120,38 140,35 160,28 180,22 200,18" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="3,3"/>
+                            </svg>
+                            <div class="chart-legend">
+                                <span><span class="legend-line solid"></span>优化前</span>
+                                <span><span class="legend-line dashed"></span>优化后</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p>通过 MQTT 数据上云全链路测试，对比分析数据传输稳定性数据，发现传输瓶颈并提出优化建议，数据驱动决策的典型实践。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Insight -->
+    <section class="section section-dark" id="insight">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">06</span>
+                <h2>Industry Insight</h2>
+                <p class="section-sub">行业认知</p>
+            </div>
+            <div class="insight-content reveal">
+                <div class="insight-text">
+                    <h3>我对罗技与中国科技市场的理解</h3>
+                    <p>罗技在全球外设市场占据领先地位，产品线覆盖键鼠、视频协作（Logitech for Business）、创作者设备（StreamCam、Yeti 麦克风）以及游戏外设（Logitech G）四大板块。在中国市场，罗技面临的竞争格局正在变化——传统对手如雷蛇、雷柏保持压力，而新兴国产品牌在性价比和本土化创新上快速追赶。</p>
+                    <p>我认为罗技的机会在于：<span class="highlight-text">将全球产品品质与中国本土化场景深度结合</span>。比如视频协作产品在后疫情时代的企业混合办公需求中仍有巨大渗透空间；游戏外设与电竞文化的绑定可以更深入；创作者经济崛起也为高端内容创作设备带来了新增量。</p>
+                    <p>这也是我选择申请罗技管培生的原因——我希望在销售、市场、电商等轮岗中，<span class="highlight-text">用我的技术理解力去连接产品与用户</span>，参与到科技产品在中国市场的价值传递过程中。</p>
+                </div>
+            </div>
+            <div class="insight-cards reveal">
+                <div class="insight-card">
+                    <div class="insight-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h4>自主学习</h4>
+                    <p>系统学习 AI 基础原理、数字化营销、SaaS 产品模式与 ToB 销售方法论</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06c-.26.22-.45.52-.54.85"/></svg>
+                    </div>
+                    <h4>技术理解力</h4>
+                    <p>电子信息工程专业背景，能快速理解罗技产品的技术逻辑与用户场景</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    </div>
+                    <h4>商业热情</h4>
+                    <p>对科技行业销售与市场推广有真实热情，关注企业数字化转型趋势</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Industry Benchmarking -->
+    <section class="section section-dark" id="benchmark">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">06+</span>
+                <h2>Industry Benchmarking</h2>
+                <p class="section-sub">行业案例对标</p>
+            </div>
+            <p class="section-desc reveal">不只看我做过什么——更展示我理解行业怎么做，且有意识地在往那个方向靠。</p>
+
+            <div class="benchmark-grid reveal" id="benchmarkGrid">
+
+                <!-- ===== Card 1: Data Analysis ===== -->
+                <div class="benchmark-card">
+                    <div class="benchmark-header">
+                        <div class="benchmark-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 16l4-8 4 8 4-8"/></svg>
+                        </div>
+                        <div class="benchmark-title">
+                            <h3>数据透视表 / VLOOKUP 做客户需求分析</h3>
+                            <span class="benchmark-companies">联合利华 · 京东零售 · 宝洁</span>
+                        </div>
+                        <div class="benchmark-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+                        </div>
+                    </div>
+                    <div class="benchmark-body">
+                        <div class="benchmark-mapping">
+                            <span class="bm-tag personal">我的做法</span>
+                            <p>实习中通过 Excel 数据透视表、VLOOKUP 分析 100+ 客户数据，输出需求报告；项目中通过数据测试发现传输瓶颈并优化。客户运营效率提升 20%。</p>
+                        </div>
+                        <div class="benchmark-cases">
+                            <div class="bm-case">
+                                <div class="bm-case-header">
+                                    <span class="bm-company">联合利华</span>
+                                    <span class="bm-tagline">渠道客户分层</span>
+                                </div>
+                                <p>联合利华中国区销售团队长期用 Excel 数据透视表对终端门店进行 <strong>ABC 分类管理</strong>：按月销售额、进货频次、品类占比三个维度做透视交叉分析，将客户分为高价值（A 类 / 月销 &gt;50 万）、成长型（B 类 / 月销 10-50 万）、潜力型（C 类 / 月销 &lt;10 万），然后对不同层级匹配差异化服务资源（A 类配备专属销售代表 + 定制促销方案，C 类统一邮件推送活动）。这个分层体系直接支撑了"千店千策"的渠道策略落地。</p>
+                                <div class="bm-key">
+                                    <span class="bm-key-label">关键指标</span>
+                                    <span>客户运营效率提升约 25%</span>
+                                </div>
+                                <div class="bm-match">
+                                    <span class="bm-key-label">可对标的点</span>
+                                    <span>实习中对 100+ 客户做需求分析、提升客户运营效率 20%——本质相同，只是规模不同</span>
+                                </div>
+                            </div>
+                            <div class="bm-case">
+                                <div class="bm-case-header">
+                                    <span class="bm-company">京东零售</span>
+                                    <span class="bm-tagline">VLOOKUP 做商品-客户关联分析</span>
+                                </div>
+                                <p>京东采销团队在早期使用 Excel VLOOKUP 函数，将客户购买记录表和商品品类表做关联匹配，定位"高频购买 A 品类但未购买 B 品类的客户群"，从而定向推送跨品类优惠券。这个做法后来演变为京东的"关联推荐"算法雏形。</p>
+                                <div class="bm-match">
+                                    <span class="bm-key-label">关键信号</span>
+                                    <span>证明"在有限工具条件下，用最简单的办法解决业务问题"的能力</span>
+                                </div>
+                            </div>
+                            <div class="bm-case">
+                                <div class="bm-case-header">
+                                    <span class="bm-company">宝洁（P&amp;G）</span>
+                                    <span class="bm-tagline">CRM 客户需求洞察</span>
+                                </div>
+                                <p>宝洁市场部的经典客户分析框架：通过 Excel 数据透视表对消费者调研数据进行 <strong>交叉频次分析</strong>（比如"购买力 &times; 品类偏好"），输出客户需求画像：<em>"预算 100-200 元 / 关注成分安全 / 偏好线下购买"</em> 这类可执行标签。这个分析方法至今仍是宝洁市场部新人的必修课。</p>
+                            </div>
+                        </div>
+                        <div class="benchmark-mapping reflection">
+                            <span class="bm-tag reflection">认知总结</span>
+                            <p>从联合利华的 ABC 分层到京东的 VLOOKUP 关联分析，再到宝洁的交叉频次分析——核心逻辑一致：在有限数据条件下，用 Excel 基础功能做结构化的客户洞察。我在实习中做的客户需求分析，本质上就是这种方法论的小规模实践。未来在罗技，面对渠道商或企业客户数据，这套分析思维可以直接复用。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== Card 2: File Management ===== -->
+                <div class="benchmark-card">
+                    <div class="benchmark-header">
+                        <div class="benchmark-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                        </div>
+                        <div class="benchmark-title">
+                            <h3>文件管理体系</h3>
+                            <span class="benchmark-companies">华为 · 字节跳动</span>
+                        </div>
+                        <div class="benchmark-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+                        </div>
+                    </div>
+                    <div class="benchmark-body">
+                        <div class="benchmark-mapping">
+                            <span class="bm-tag personal">我的做法</span>
+                            <p>在俱乐部搭建完整文件管理体系，规范管理 100+ 份文件，按统一命名规则与目录结构归档，检索效率提升 70%。</p>
+                        </div>
+                        <div class="benchmark-cases">
+                            <div class="bm-case">
+                                <div class="bm-case-header">
+                                    <span class="bm-company">华为</span>
+                                    <span class="bm-tagline">流程文档管理 + "日落法"</span>
+                                </div>
+                                <p>华为内部推行严格的文档管理制度：所有项目文档、会议纪要、技术方案必须按统一编号（如 "HW-IT-2023-001"）归档到部门知识库，模板、命名规则、版本号规范都有明确 SOP。核心是任正非提出的<strong>"日落法"</strong>（当日事当日毕 + 当日文档当日归档）。华为还设有一个原则：<strong>文档 &gt; 口头沟通</strong>——任何决策必须落实到文档，否则视为未发生。</p>
+                                <div class="bm-key">
+                                    <span class="bm-key-label">量化参考</span>
+                                    <span>标准化文档管理使项目交接效率提升约 40%</span>
+                                </div>
+                                <div class="bm-match">
+                                    <span class="bm-key-label">可对标的点</span>
+                                    <span>俱乐部文件管理体系、规范 100+ 份文件、检索效率提升 70%——这个结果放在企业里已相当出色</span>
+                                </div>
+                            </div>
+                            <div class="bm-case">
+                                <div class="bm-case-header">
+                                    <span class="bm-company">字节跳动</span>
+                                    <span class="bm-tagline">飞书知识库（Lark Docs）体系</span>
+                                </div>
+                                <p>字节跳动内部通过飞书文档建立了全员知识管理体系：每个项目必须产出一份"项目文档"和一个"FAQ"，按 <strong>OKR &rarr; 项目 &rarr; 复盘 &rarr; SOP</strong> 的目录结构归档。新员工入职后的学习路径就是直接阅读相关项目文档库，而不依赖老人口头传授。飞书文档的"双向链接"和"版本管理"功能确保了每次迭代都有迹可循。</p>
+                            </div>
+                        </div>
+                        <div class="benchmark-mapping reflection">
+                            <span class="bm-tag reflection">认知总结</span>
+                            <p>华为用"日落法"和编号体系保证文档及时性与可追溯性，字节用飞书知识库实现知识传承不依赖人。我在俱乐部搭建的文件管理体系，虽然规模小，但底层逻辑一致——通过标准化命名、目录结构和归档规范，让信息可检索、可复用。未来在罗技的轮岗中，面对跨部门协作和项目交接，这套文件管理意识可以直接迁移。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== Card 3: SOP ===== -->
+                <div class="benchmark-card">
+                    <div class="benchmark-header">
+                        <div class="benchmark-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </div>
+                        <div class="benchmark-title">
+                            <h3>SOP 流程</h3>
+                            <span class="benchmark-companies">麦当劳 · 海底捞</span>
+                        </div>
+                        <div class="benchmark-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+                        </div>
+                    </div>
+                    <div class="benchmark-body">
+                        <div class="benchmark-mapping">
+                            <span class="bm-tag personal">我的做法</span>
+                            <p>在俱乐部制定并推行 SOP 流程，覆盖活动执行、文件归档、新人交接等环节，工作出错率降低 30%。</p>
+                        </div>
+                        <div class="benchmark-cases">
+                            <div class="bm-case">
+                                <div class="bm-case-header">
+                                    <span class="bm-company">麦当劳</span>
+                                    <span class="bm-tagline">全球运营 SOP 的教科书级案例</span>
+                                </div>
+                                <p>麦当劳的 SOP 覆盖到每一个动作：薯条从炸好到售出的<strong>最佳时间是 7 分钟</strong>、牛肉饼的<strong>翻面时机</strong>、门店打烊的 <strong>33 步清洁流程</strong>。麦当劳<strong>不依赖"人"的发挥，而是依赖"系统"的稳定</strong>——一个高中毕业生经过 SOP 培训，就能做出和全球任何一家店一致的汉堡。</p>
+                                <div class="bm-key">
+                                    <span class="bm-key-label">关键指标</span>
+                                    <span>SOP 体系支撑了麦当劳全球 38,000+ 家门店的质量一致性</span>
+                                </div>
+                                <div class="bm-match">
+                                    <span class="bm-key-label">可对标的点</span>
+                                    <span>为俱乐部建立 SOP 流程、出错率降低 30%——这就是麦当劳式思维在小型组织中的实践</span>
+                                </div>
+                            </div>
+                            <div class="bm-case">
+                                <div class="bm-case-header">
+                                    <span class="bm-company">海底捞</span>
+                                    <span class="bm-tagline">服务标准化与个性化并行</span>
+                                </div>
+                                <p>海底捞的 SOP 框架分为两层：<strong>硬性 SOP</strong>（上菜流程、清洁标准、排班表）和<strong>软性 SOP</strong>（"观察客户需求"的 12 个标准节点，如"客户看手机超过 3 秒是否主动递充电宝？"）。SOP 不是死板约束，而是为一线员工提供<strong>决策框架</strong>，在这个框架内鼓励个性化发挥。</p>
+                                <div class="bm-match">
+                                    <span class="bm-key-label">关键信号</span>
+                                    <span>好的 SOP 不是束缚执行力的，而是为执行力兜底的</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="benchmark-mapping reflection">
+                            <span class="bm-tag reflection">认知总结</span>
+                            <p>麦当劳用极致的 SOP 保证全球品质一致，海底捞在 SOP 之上留出个性化发挥空间。我在俱乐部推行的 SOP 虽然简单，但逻辑一致——把重复性工作流程化，降低对人的依赖。罗技作为全球企业，从供应链到客户服务的 SOP 体系至关重要，我的 SOP 意识和实践经验可以帮助我快速融入这类标准化运营体系。</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- English -->
+    <section class="section" id="english">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">07</span>
+                <h2>English Showcase</h2>
+                <p class="section-sub">英语能力展示</p>
+            </div>
+            <div class="english-content reveal">
+                <div class="english-card">
+                    <div class="english-card-header">
+                        <span class="lang-tag active">EN</span>
+                        <span class="lang-label">Self Introduction</span>
+                    </div>
+                    <div class="english-body">
+                        <p class="english-text">I am Luting He, a 2026 graduate with a major in Electronic Information Engineering. My background combines <span class="highlight-text">technical logic</span>, <span class="highlight-text">customer-centric service awareness</span>, and <span class="highlight-text">strong execution</span>&mdash;qualities shaped by my internship, campus leadership, and athletic experience.</p>
+                        <p class="english-text">During my internship, I managed data from 100+ clients using Excel pivot tables and VLOOKUP to generate actionable demand reports. As secretary of a university running club, I established standardized file management systems and coordinated 10+ campus events with over 2,000 participants. As a 3-time provincial long-distance running champion, I know how to set goals and deliver under pressure.</p>
+                        <p class="english-text">I am passionate about technology and business. I have self-studied AI fundamentals, digital marketing, SaaS product models, and ToB sales methodologies. I am actively improving my English listening and speaking skills, and I am eager to contribute to Logitech's growth in the China market through the Management Trainee program.</p>
+                    </div>
+                </div>
+                <div class="english-badges reveal">
+                    <div class="badge-item">
+                        <span class="badge-label">CET-4</span>
+                        <span class="badge-desc">通过</span>
+                    </div>
+                    <div class="badge-item">
+                        <span class="badge-label">考研英语</span>
+                        <span class="badge-desc">80分（上海）</span>
+                    </div>
+                    <div class="badge-item">
+                        <span class="badge-label">能力</span>
+                        <span class="badge-desc">商品信息阅读 · 基础邮件回复 · 自我介绍</span>
+                    </div>
+                    <div class="badge-item">
+                        <span class="badge-label">提升中</span>
+                        <span class="badge-desc">听力 · 口语 · 商务沟通</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-number">08</span>
+                <h2>Contact</h2>
+                <p class="section-sub">联系我</p>
+            </div>
+            <div class="contact-content reveal">
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <a href="mailto:heluting_eie2026@163.com" class="contact-link">heluting_eie2026@163.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <span class="contact-link">152-6057-5720</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="17" y1="2" x2="17" y2="7"/><line x1="12" y1="2" x2="12" y2="7"/><line x1="7" y1="2" x2="7" y2="7"/><path d="M7 7h10v2c0 3-1 5-5 5s-5-2-5-5V7z"/><path d="M7 7h10v2c0 3-1 5-5 5s-5-2-5-5V7z"/><path d="M2 22h20"/><path d="M7 14v4"/><path d="M12 14v4"/><path d="M17 14v4"/></svg>
+                        </div>
+                        <span class="contact-link">hlt20040620</span>
+                        <span class="contact-label">微信</span>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <p>如果您对我的作品感兴趣，欢迎通过以上方式联系我</p>
+                    <a href="#" class="btn-primary" id="downloadResume">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        下载简历 PDF
+                    </a>
+                </div>
+                <div class="contact-footer">
+                    <p>&copy; 2026 何璐婷 &middot; Designed for Logitech Management Trainee Application</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
